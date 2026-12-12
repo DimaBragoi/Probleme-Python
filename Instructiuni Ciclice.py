@@ -33,3 +33,29 @@ if nume:
     pass
 else:
     print("Nume nu exista")
+
+
+a=int(input())
+b=int(input())
+c=input("Introdu semn(+, -, *, /, //, **, %)")
+
+if c=="+":
+    print(a+b)
+elif c=="-":
+    print(a-b)
+elif c=="*":
+    print(a*b)
+elif c=="/":
+    if b!=0:
+        print(a/b)
+    else:
+        print("b = 0")
+elif c=="**":
+    print(a**b)
+elif c=="//":
+    print(a//b)
+elif c=="%":
+    print(a%b)
+else:
+    print("Semn necunoscut!")
+
