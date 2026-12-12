@@ -30,7 +30,7 @@ print(f"{x} este par") if x%2==0 else print(f"{x} este impar")
 
 nume=input("Intordu numele tau: ")
 if nume:
-    pass
+    pass#placeholder
 else:
     print("Nume nu exista")
 
