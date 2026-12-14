@@ -82,8 +82,8 @@ print("Sa finisat")
 #Pass
 n=3
 for i in range(1,10):
-    if i==3:
-        break
+    if i==n:
+        pass
     else:
         print(i)
 print("Sa finisat")
