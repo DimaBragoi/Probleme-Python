@@ -6,7 +6,7 @@ print("Locuri disponibile:", capacitate-len(inventar))
 
 obiect=input("\nIntroduceti obiectul gasit:")
 
-if len(inventar)<capacitate and obiect not in inventar:
+if len(inventar)<=capacitate and obiect not in inventar:
     inventar.append(obiect)
     print("Obiect adugat cu succes!")
 elif obiect in inventar:
