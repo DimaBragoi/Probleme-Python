@@ -23,6 +23,6 @@ for i in range (3):
     print("\nIncercarea",i+2)
 else:
     print("Ai epuizat incercarile!")
-    print("Codul secret era:","".join(cod_secret))
+    print("Codul secret era:",cod_secret)
 
 print("\nIstoricul incercarilor:",incercari)
