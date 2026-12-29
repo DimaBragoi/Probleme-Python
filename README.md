@@ -35,7 +35,6 @@ Pentru a putea deschide, modifica si executa exercitiile din acest repository, s
 - 🐍 **[Python](https://www.python.org/downloads/)** – interpretorul Python. Se recomanda instalarea ultimei versiuni stabile disponibile.
 - 💻 **[Visual Studio Code](https://code.visualstudio.com/)** – editor de cod pentru scrierea si rularea programelor Python.
 - 🧩 **[Python Extension for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-python.python)** – extensie necesara pentru lucrul mai usor cu Python in Visual Studio Code.
-- ⚙️ **[Code::Blocks](https://www.codeblocks.org/)** – editor destinat in principal programarii in C/C++, inclus aici ca alternativa pentru alte activitati de programare.
 
 ## 💻 Limbaj utilizat
 
